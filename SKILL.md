@@ -37,11 +37,11 @@ Use the product, installed version, component, distinctive error and trigger. Se
 Compare the reported setup, trigger, failure and recovery with local and healthy-peer evidence. In the existing closeout cite the strongest source and explain whether it matches, is related with a meaningful difference, or yielded no relevant match. If search access is unavailable, say which source remains unchecked.
 For a proposed remedy, distinguish a suggestion, merged change and released fix. Check whether the installed build contains it and what local customizations it affects. A closed issue alone proves neither applicability nor rollout. Verify any candidate through the existing approval and pilot process.
 
-## Choose prevention at the source
+## Decide what still needs to exist and how to prevent recurrence
 
-Ask whether the failing component still serves a purpose. Identify its contents, the work that reads or writes it, and any startup, maintenance or recovery process that expects or recreates it. Where relevant, compare a working peer that does the same job without it. Record what that comparison proves and what it leaves open.
+For a store, service, container, configuration file or scheduled job, ask whether it still serves a purpose. Identify what uses it and what expects or recreates it during startup, maintenance or recovery. Compare a working peer that does the same job without it when available. For a wrong value or reference, trace the source that supplies it and check who relies on the old value.
 Present each credible option that gives the owner a meaningful choice. Consider keeping, repairing, replacing or retiring the component when the evidence supports it. If only one option is credible, explain why. For each, state what it fixes, the evidence, effects on other work, remaining risk and upkeep, and what would prove it works.
-Recommend the option that best addresses the underlying cause, prevents recurrence and preserves needed work. Use simplicity to break a tie between equally effective options. A small diagnostic test can resolve uncertainty before a larger correction.
+First rule out options that would disrupt required work without a verified replacement. Among the remaining options, recommend the one that best addresses the underlying cause and prevents recurrence. If the evidence shows no meaningful difference in protection, prefer the simpler option. For one proven cause with one credible repair, give the recommendation and its reason in one sentence. Mention a rejected alternative only if it was a real choice.
 For retirement, check references and dependencies, identify how to restore the component and test on an isolated copy when feasible. Verify the event that might recreate it and the next normal work output. Keep recommendations separate from approval to act.
 Use a setting repair for a setting fault. Reserve a software patch for a demonstrated code defect.
 When a shared tool permits a repeatable mistake, consider preventing the invalid action in that tool. Verify the control against the actual failure mechanism.
@@ -58,6 +58,8 @@ Victor retains his specialist reporting and repair rules. Review-only agents han
 Keep secrets out of evidence and handoffs. Preserve source data and active work. Use protected references where needed.
 
 ## Prove the correction
+
+When evaluating this skill, record the target revision, actual skill path and matching runtime file hashes before starting a fresh session. Confirm the pilot agent loaded that copy. Hold the pilot if the versions differ. The reviewer checks the recommendation against the incident evidence, including evidence against it, and records pass or fail with reasons in the owning issue. Listing options alone cannot pass.
 
 Define success before the change. Choose one representative agent with the original failure and a relevant shared dependency to check, if one exists.
 Use the same operating account and normal entry point. Test the event that could undo the repair, such as settings regeneration or software replacement.
@@ -90,6 +92,7 @@ Victor uses this evidence inside his existing fleet procedure, which owns classi
 - Immediate cause: Cite the observation that explains the failure.
 - Enabling weakness: Explain what allowed the cause to reach working agents, or name the missing evidence.
 - Why keep, repair or retire it? Record the credible options, the recommendation and the evidence behind it.
+- Decision: Record who decided, when, which option and scope they approved, declined or deferred, or whose decision is pending.
 - Durable fix: Identify the controlling source and whether the correction is proposed or applied.
 - Proof event: Identify the specific operation that can recreate the failure and the source that controls it. State how to verify the safeguard during that operation and the next normal use. If the operation is unknown, record the missing evidence and keep prevention open.
 - Result: Link dated evidence for each check, including the saved or delivered output when relevant. Mark pending checks.
