@@ -1,0 +1,55 @@
+---
+name: z-tech-diagnose-solution
+description: Diagnose lost technical work, repeat incidents or risky repairs. Trace what allowed failure, propose prevention, and verify real output on one agent.
+---
+
+# Z Tech Diagnose Solution
+
+## Establish the business impact
+
+Start from the work someone expected. Identify the affected user or agent, the time window, the expected destination and the actual result.
+Distinguish a job starting, completing, saving and delivering. A missing report can mean failed execution, suppressed delivery or missing evidence.
+Preserve the original receipt. Read the latest owning issue and closeout before repeating an old diagnosis or asking Jack for a decision.
+Group alerts when evidence points to one underlying incident. A brief recovered warning with no lost function may need observation only.
+
+## Trace two levels of cause
+
+Ask “What caused this failure?” Then ask “What allowed that cause to reach working agents?”
+Connect each answer to an observation. Compare the last known working run with the failed run and relevant intervening changes.
+Trace the live value, file or behavior to the source that recreates it during startup, software replacement or scheduled execution.
+Identify who else depends on the same service, setting, account or build. Explain intentional differences between affected and healthy systems.
+Separate proven cause, plausible explanation and unknown. A successful restart establishes recovery only for the tested function.
+If competing causes imply different repairs, choose the smallest authorized check that distinguishes them. State the missing evidence if it cannot be obtained.
+Check the outcome of earlier work before suggesting a replay that might repeat deliveries, writes or charges.
+
+## Choose prevention at the source
+
+Describe the smallest change that removes the proven cause, what else it could affect and how to return safely to the last working state.
+Use a setting repair for a setting fault. Reserve a software patch for a demonstrated code defect.
+When a shared tool permits a repeatable mistake, consider preventing the invalid action in that tool. Verify the control against the actual failure mechanism.
+When an outside service caused the fault, identify what the team can realistically control. Recovery or monitoring may be the right outcome.
+If urgent restoration is already authorized, keep the workaround and preventive correction distinct. Record “service restored, prevention still open” where accurate.
+Use the existing patch register or incident record where applicable. Avoid a new checklist, permanent restart rule or fleet-wide fix from a single symptom.
+
+## Respect the assignment
+
+This skill supplies diagnosis and solution design. Use evidence and capabilities already authorized for this assignment.
+In Diagnose Mode, present the evidence, proposed scope, risks, recovery plan and proof. Wait for confirmation before changing the system.
+In Get-er-Done Mode, apply existing authority. Return to diagnosis and confirmation if a new material issue changes scope or risk.
+Victor retains his specialist reporting and repair rules. Review-only agents hand findings to the technical owner.
+Keep secrets out of evidence and handoffs. Preserve source data and active work. Use protected references where needed.
+
+## Prove the correction
+
+Define success before the change. Choose one representative agent with the original failure and a relevant shared dependency to check, if one exists.
+Use the same operating account and normal entry point. Test the event that could undo the repair, such as settings regeneration or software replacement.
+For a scheduled deliverable, verify the next original run and its expected content at the destination. Distinguish manual or isolated tests from that result.
+Verify other work that shares the changed component. Confirm earlier lost work separately. A later successful run cannot establish a prior request completed.
+Stop expansion if the pilot fails. Preserve the working state, record the failed attempt and use the authorized recovery path. Widen only within approved scope.
+Stop at three failed attempts at the same repair, or sooner if the existing limit is lower. Return to diagnosis earlier if the evidence changes.
+
+## Report the decision
+
+Lead with the business result. In plain language explain the failure, immediate cause, enabling weakness, durable correction and proof.
+Say which changes were proposed, applied or proved. Include any remaining uncertainty, original lost output and the next owner or decision when needed.
+Use the existing issue and journal according to the agent’s role. Link evidence, reconcile later updates and retire stale approval requests.
