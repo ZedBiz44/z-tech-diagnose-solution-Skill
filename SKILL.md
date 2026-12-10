@@ -72,8 +72,8 @@ Victor uses this evidence inside his existing fleet procedure, which owns classi
 - Immediate cause: Cite the observation that explains the failure.
 - Enabling weakness: Explain what allowed the cause to reach working agents, or name the missing evidence.
 - Durable fix: Identify the controlling source and whether the correction is proposed or applied.
-- Proof event: Name the event that could undo the correction and the next normal use that must succeed.
+- Proof event: Identify the specific operation that can recreate the failure and the source that controls it. State how to verify the safeguard during that operation and the next normal use. If the operation is unknown, record the missing evidence and keep prevention open.
 - Result: Link dated evidence for each check, including the saved or delivered output when relevant. Mark pending checks.
 - Remaining risk: Name affected dependencies, unresolved gaps and any earlier work still missing.
-- Status: Record service as impaired, restored or unaffected. Record prevention as open or proved. Mark proved only when the proof event and normal-use evidence support it.
+- Status: Name each affected function and record its baseline and current state. Identify working functions checked for side effects. Record prevention as open or proved for the stated failure. A full pass requires evidence that the safeguard held through the named operation and normal use.
 - Owner: Name who owns the next check or decision. State when it can be made.
