@@ -8,7 +8,7 @@ Use it when work is lost, incidents repeat, several systems show a common failur
 
 ## Scope and approval
 
-Cody, Manus, Victor and the Professor can apply the method within their assigned roles. It adds no tools, secret access or repair authority. Jack’s existing approval and pilot rules govern production changes.
+Apply the method within your assigned role. The Notion SOP names the current owners. It adds no tools, secret access or repair authority. Jack’s existing approval and pilot rules govern production changes.
 
 ## Validate and use
 

@@ -54,7 +54,7 @@ Use the existing patch register or incident record where applicable. Avoid a new
 This skill supplies diagnosis and solution design. Use evidence and capabilities already authorized for this assignment.
 In Diagnose Mode, present the evidence, proposed scope, risks, recovery plan and proof. Wait for confirmation before changing the system.
 In Get-er-Done Mode, apply existing authority. Return to diagnosis and confirmation if a new material issue changes scope or risk.
-Victor retains his specialist reporting and repair rules. Review-only agents hand findings to the technical owner.
+The fleet diagnosis procedure retains its specialist reporting and repair rules. Review-only agents hand findings to the technical owner.
 Keep secrets out of evidence and handoffs. Preserve source data and active work. Use protected references where needed.
 
 ## Prove the correction
@@ -78,15 +78,15 @@ Use the existing issue and journal according to the agent’s role. Link evidenc
 
 Choose the control for the demonstrated failure. Check its current owner and version before proposing a change.
 - Software replacement: consult the [patch index](https://github.com/ZedBiz44/ZedBiz-general-tech-issues-updates/blob/main/tracking/runtime-patches/index.json) and its linked app-scope manifests (lists of expected files and hashes). Compare the installed and replacement versions.
-- Shared addresses: check both the saved fixed address and the range Docker may assign automatically. The [network inspection](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/803#issuecomment-7592564130) explains why a fixed address alone was insufficient.
+- Shared addresses: check both the saved fixed address and the range Docker may assign automatically. A saved fixed address is necessary but not proof. The [network inspection](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/803#issuecomment-7592564130) shows the mechanism.
 - Workboard writes: check the actual operating account, database and support-file owners, and the failed operation. The [ownership investigation](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/801) distinguishes an incorrect owner from a remembered failure after ownership was corrected.
-- Scheduled jobs: compare the supported saved job definition, current revision and original run receipt. Use a verified export if one exists. The proposed daily cron export has no confirmed deployment in the cited [review](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/803#issuecomment-7592564130). Verify the supported update path before recommending a restart.
+- Scheduled jobs: compare the supported saved job definition, current revision and original run receipt. Use a verified export if one exists. Check the current status of any proposed export in the owning issue before relying on it. Verify the supported update path before recommending a restart. The [review](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/803#issuecomment-7592564130) shows the check.
 
 ## File the repair closeout
 
 The technical record keeper adds one dated closeout to the existing owning GitHub issue. A reviewer without filing authority returns the same fields to the owner.
 Update that record when the outstanding proof arrives. Keep an unknown as unknown. A temporary recovery may have service restored and prevention open.
-Victor uses this evidence inside his existing fleet procedure, which owns classification, repair authority, reporting, destinations and timing. Link the closeout from that report.
+That procedure uses this evidence and owns classification, repair authority, reporting, destinations and timing. Link the closeout from its report.
 
 - Lost output: Name the expected work, destination and affected agent. State whether the original outcome is known.
 - Immediate cause: Cite the observation that explains the failure.
