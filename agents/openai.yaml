@@ -1,0 +1,4 @@
+interface:
+  display_name: "Z Tech Diagnose Solution"
+  short_description: "Trace technical failures and prevent repeat incidents"
+  default_prompt: "Use $z-tech-diagnose-solution to explain why this failure occurred, what allowed it, and how to prove the proposed repair."
