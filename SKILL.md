@@ -23,6 +23,20 @@ Separate proven cause, plausible explanation and unknown. A successful restart e
 If competing causes imply different repairs, choose the smallest authorized check that distinguishes them. State the missing evidence if it cannot be obtained.
 Check the outcome of earlier work before suggesting a replay that might repeat deliveries, writes or charges.
 
+## Reconstruct the history when origin or timing matters
+
+Answer three distinct questions. When did the condition first exist? What triggered the first observed failure? What kept it failing or could recreate it?
+Use the best timestamp for each event. For example, an internal creation record, a file copy time, and a first failed job can describe different days.
+Check the owning GitHub issues, comments, commits or deployment receipts AND the Notion technical journals for the relevant dates. Search by agent, peer, historical server and shared operation. Compare timestamps in the same timezone and retain original labels.
+State which operation the records actually tie to the change. Treat same-day work as a lead. If history is missing, name the gap and the smallest safe check that could distinguish the explanations. Use an isolated copy or fixture when testing a suspected trigger would disrupt live work.
+
+## Check the external community
+
+When the cause or product behavior is unclear, the fault recurs, a platform patch or upgrade is being considered, or Jack asks, search the relevant product community for both matching incidents and existing solutions.
+Use the product, installed version, component, distinctive error and trigger. Search official issues and discussions, then check linked fixes, release notes and documentation. Use credible community reports for leads. Search public sources with sanitized terms and keep internal data private.
+Compare the reported setup, trigger, failure and recovery with local and healthy-peer evidence. In the existing closeout cite the strongest source and explain whether it matches, is related with a meaningful difference, or yielded no relevant match. If search access is unavailable, say which source remains unchecked.
+For a proposed remedy, distinguish a suggestion, merged change and released fix. Check whether the installed build contains it and what local customizations it affects. A closed issue alone proves neither applicability nor rollout. Verify any candidate through the existing approval and pilot process.
+
 ## Choose prevention at the source
 
 Describe the smallest change that removes the proven cause, what else it could affect and how to return safely to the last working state.
