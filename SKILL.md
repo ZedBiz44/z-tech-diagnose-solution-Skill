@@ -17,7 +17,8 @@ Group alerts when evidence points to one underlying incident. A brief recovered 
 Ask “What caused this failure?” Then ask “What allowed that cause to reach working agents?”
 Connect each answer to an observation. Compare the last known working run with the failed run and relevant intervening changes.
 Trace the live value, file or behavior to the source that recreates it during startup, software replacement or scheduled execution.
-Identify who else depends on the same service, setting, account or build. Explain intentional differences between affected and healthy systems.
+Identify who else depends on the same service, setting, account or build. For a potentially shared fault, compare the same function on an affected agent and a working peer on its host, then a comparable agent on another host. For host-level faults compare servers with the same role and dependency. Use the incident window and distinguish later changes.
+Record the denominator, shared conditions, meaningful differences and any missing historical evidence. Explain what each comparison rules out and what remains unknown. Broaden only as needed. A healthy peer or matching setting alone cannot establish cause or justify a wider repair.
 Separate proven cause, plausible explanation and unknown. A successful restart establishes recovery only for the tested function.
 If competing causes imply different repairs, choose the smallest authorized check that distinguishes them. State the missing evidence if it cannot be obtained.
 Check the outcome of earlier work before suggesting a replay that might repeat deliveries, writes or charges.
