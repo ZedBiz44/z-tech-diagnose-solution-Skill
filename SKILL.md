@@ -39,7 +39,10 @@ For a proposed remedy, distinguish a suggestion, merged change and released fix.
 
 ## Choose prevention at the source
 
-Describe the smallest change that removes the proven cause, what else it could affect and how to return safely to the last working state.
+Ask whether the failing component still serves a purpose. Identify its contents, the work that reads or writes it, and any startup, maintenance or recovery process that expects or recreates it. Where relevant, compare a working peer that does the same job without it. Record what that comparison proves and what it leaves open.
+Present each credible option that gives the owner a meaningful choice. Consider keeping, repairing, replacing or retiring the component when the evidence supports it. If only one option is credible, explain why. For each, state what it fixes, the evidence, effects on other work, remaining risk and upkeep, and what would prove it works.
+Recommend the option that best addresses the underlying cause, prevents recurrence and preserves needed work. Use simplicity to break a tie between equally effective options. A small diagnostic test can resolve uncertainty before a larger correction.
+For retirement, check references and dependencies, identify how to restore the component and test on an isolated copy when feasible. Verify the event that might recreate it and the next normal work output. Keep recommendations separate from approval to act.
 Use a setting repair for a setting fault. Reserve a software patch for a demonstrated code defect.
 When a shared tool permits a repeatable mistake, consider preventing the invalid action in that tool. Verify the control against the actual failure mechanism.
 When an outside service caused the fault, identify what the team can realistically control. Recovery or monitoring may be the right outcome.
@@ -86,6 +89,7 @@ Victor uses this evidence inside his existing fleet procedure, which owns classi
 - Lost output: Name the expected work, destination and affected agent. State whether the original outcome is known.
 - Immediate cause: Cite the observation that explains the failure.
 - Enabling weakness: Explain what allowed the cause to reach working agents, or name the missing evidence.
+- Why keep, repair or retire it? Record the credible options, the recommendation and the evidence behind it.
 - Durable fix: Identify the controlling source and whether the correction is proposed or applied.
 - Proof event: Identify the specific operation that can recreate the failure and the source that controls it. State how to verify the safeguard during that operation and the next normal use. If the operation is unknown, record the missing evidence and keep prevention open.
 - Result: Link dated evidence for each check, including the saved or delivered output when relevant. Mark pending checks.
