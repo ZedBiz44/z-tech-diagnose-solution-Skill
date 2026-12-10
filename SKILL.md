@@ -53,3 +53,27 @@ Stop at three failed attempts at the same repair, or sooner if the existing limi
 Lead with the business result. In plain language explain the failure, immediate cause, enabling weakness, durable correction and proof.
 Say which changes were proposed, applied or proved. Include any remaining uncertainty, original lost output and the next owner or decision when needed.
 Use the existing issue and journal according to the agent’s role. Link evidence, reconcile later updates and retire stale approval requests.
+
+## Find the existing control
+
+Choose the control for the demonstrated failure. Check its current owner and version before proposing a change.
+- Software replacement: consult the [patch index](https://github.com/ZedBiz44/ZedBiz-general-tech-issues-updates/blob/main/tracking/runtime-patches/index.json) and its linked app-scope manifests (lists of expected files and hashes). Compare the installed and replacement versions.
+- Shared addresses: check both the saved fixed address and the range Docker may assign automatically. The [network inspection](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/803#issuecomment-7592564130) explains why a fixed address alone was insufficient.
+- Workboard writes: check the actual operating account, database and support-file owners, and the failed operation. The [ownership investigation](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/801) distinguishes an incorrect owner from a remembered failure after ownership was corrected.
+- Scheduled jobs: compare the supported saved job definition, current revision and original run receipt. Use a verified export if one exists. The proposed daily cron export has no confirmed deployment in the cited [review](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/803#issuecomment-7592564130). Verify the supported update path before recommending a restart.
+
+## File the repair closeout
+
+The technical record keeper adds one dated closeout to the existing owning GitHub issue. A reviewer without filing authority returns the same fields to the owner.
+Update that record when the outstanding proof arrives. Keep an unknown as unknown. A temporary recovery may have service restored and prevention open.
+Victor uses this evidence inside his existing fleet procedure, which owns classification, repair authority, reporting, destinations and timing. Link the closeout from that report.
+
+- Lost output: Name the expected work, destination and affected agent. State whether the original outcome is known.
+- Immediate cause: Cite the observation that explains the failure.
+- Enabling weakness: Explain what allowed the cause to reach working agents, or name the missing evidence.
+- Durable fix: Identify the controlling source and whether the correction is proposed or applied.
+- Proof event: Name the event that could undo the correction and the next normal use that must succeed.
+- Result: Link dated evidence for each check, including the saved or delivered output when relevant. Mark pending checks.
+- Remaining risk: Name affected dependencies, unresolved gaps and any earlier work still missing.
+- Status: Record service as impaired, restored or unaffected. Record prevention as open or proved. Mark proved only when the proof event and normal-use evidence support it.
+- Owner: Name who owns the next check or decision. State when it can be made.
