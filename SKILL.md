@@ -5,6 +5,14 @@ description: Diagnose lost technical work, repeat incidents or risky repairs. Tr
 
 # Z Tech Diagnose Solution
 
+## Own the investigation from the first request
+
+A request to diagnose gives you standing permission to research and run all relevant, nondisruptive checks within your existing access. Do the work in this turn. A finding that raises a new question calls for more investigation when the answer could change the solution. A status update, issue entry or list of future tests does not finish the assignment.
+
+Test each credible explanation and candidate correction as far as the evidence allows. Use normal read paths, past outputs, disposable copies, test builds and fixtures. Exercise normal use, failure cases, side effects and the event that could bring the fault back. Choose tests for what they settle. Keep going while another safe test or source could materially change your answer.
+
+In Diagnose Mode, pause before a structural or live change, a disruptive test, or an action that puts data, service or money at risk. Isolated diagnostic work can change a disposable copy. Keep its storage, credentials, integrations and deliveries separate from production. If one check crosses a boundary, finish the independent work first. Name the specific decision, effect, recovery plan and question that check would settle.
+
 ## Establish the business impact
 
 Start from the work someone expected. Identify the affected user or agent, the time window, the expected destination and the actual result.
@@ -20,7 +28,7 @@ Trace the live value, file or behavior to the source that recreates it during st
 Identify who else depends on the same service, setting, account or build. For a potentially shared fault, compare the same function on an affected agent and a working peer on its host, then a comparable agent on another host. For host-level faults compare servers with the same role and dependency. Use the incident window and distinguish later changes.
 Record the denominator, shared conditions, meaningful differences and any missing historical evidence. Explain what each comparison rules out and what remains unknown. Broaden only as needed. A healthy peer or matching setting alone cannot establish cause or justify a wider repair.
 Separate proven cause, plausible explanation and unknown. A successful restart establishes recovery only for the tested function.
-If competing causes imply different repairs, choose the smallest authorized check that distinguishes them. State the missing evidence if it cannot be obtained.
+When competing causes imply different repairs, run the checks that distinguish them. Record observations that support or weaken each explanation.
 Check the outcome of earlier work before suggesting a replay that might repeat deliveries, writes or charges.
 
 ## Reconstruct the history when origin or timing matters
@@ -28,14 +36,14 @@ Check the outcome of earlier work before suggesting a replay that might repeat d
 Answer three distinct questions. When did the condition first exist? What triggered the first observed failure? What kept it failing or could recreate it?
 Use the best timestamp for each event. For example, an internal creation record, a file copy time, and a first failed job can describe different days.
 Check the owning GitHub issues, comments, commits or deployment receipts AND the Notion technical journals for the relevant dates. Search by agent, peer, historical server and shared operation. Compare timestamps in the same timezone and retain original labels.
-State which operation the records actually tie to the change. Treat same-day work as a lead. If history is missing, name the gap and the smallest safe check that could distinguish the explanations. Use an isolated copy or fixture when testing a suspected trigger would disrupt live work.
+State which operation the records actually tie to the change. Treat same-day work as a lead. For upgrades, compare the last working build, the stock replacement and the installed result. Check which earlier local fixes carried forward. If history is missing, try other records and safe tests, then identify any remaining gap. Use an isolated copy or fixture when testing a suspected trigger would disrupt live work.
 
 ## Check the external community
 
-When the cause or product behavior is unclear, the fault recurs, a platform patch or upgrade is being considered, or Jack asks, search the relevant product community for both matching incidents and existing solutions.
+For every diagnosis, investigate internal records, search the official GitHub repositories of the products and skills involved, and run an online search for matching reports and existing solutions. Follow the actual stack, including OpenClaw, Hermes, plugins and dependencies where relevant. Check issues, discussions, pull requests, commits, releases and documentation. Search beyond GitHub for community experience. Report where you looked if nothing relevant turns up.
 Use the product, installed version, component, distinctive error and trigger. Search official issues and discussions, then check linked fixes, release notes and documentation. Use credible community reports for leads. Search public sources with sanitized terms and keep internal data private.
 Compare the reported setup, trigger, failure and recovery with local and healthy-peer evidence. In the existing closeout cite the strongest source and explain whether it matches, is related with a meaningful difference, or yielded no relevant match. If search access is unavailable, say which source remains unchecked.
-For a proposed remedy, distinguish a suggestion, merged change and released fix. Check whether the installed build contains it and what local customizations it affects. A closed issue alone proves neither applicability nor rollout. Verify any candidate through the existing approval and pilot process.
+For a proposed remedy, distinguish a suggestion, merged change and released fix. Check whether the installed build contains it and what local customizations it affects. A closed issue alone proves neither applicability nor rollout. Test applicable candidates in isolation during diagnosis. Use the pilot and approval process for live changes.
 
 ## Decide what still needs to exist and how to prevent recurrence
 
@@ -51,15 +59,14 @@ Use the existing patch register or incident record where applicable. Avoid a new
 
 ## Respect the assignment
 
-This skill supplies diagnosis and solution design. Use evidence and capabilities already authorized for this assignment.
-In Diagnose Mode, present the evidence, proposed scope, risks, recovery plan and proof. Wait for confirmation before changing the system.
+A diagnosis includes research, safe testing and solution design. Apply the live-change boundary above.
 In Get-er-Done Mode, apply existing authority. Return to diagnosis and confirmation if a new material issue changes scope or risk.
 The fleet diagnosis procedure retains its specialist reporting and repair rules. Review-only agents hand findings to the technical owner.
 Keep secrets out of evidence and handoffs. Preserve source data and active work. Use protected references where needed.
 
 ## Prove the correction
 
-When evaluating this skill, record the target revision, actual skill path and matching runtime file hashes before starting a fresh session. Confirm the pilot agent loaded that copy. Hold the pilot if the versions differ. The reviewer checks the recommendation against the incident evidence, including evidence against it, and records pass or fail with reasons in the owning issue. Listing options alone cannot pass.
+When evaluating this skill, record the target revision, actual skill path and matching runtime file hashes before starting a fresh session. Confirm the pilot agent loaded that copy. Hold the pilot if the versions differ. The reviewer checks the recommendation against the incident evidence, including evidence against it, and records pass or fail with reasons in the owning issue. Give the pilot the original prompt without follow-up hints. Fail it if the first answer leaves material safe work for someone to request, invents test results, or claims an old receipt as a fresh test.
 
 Define success before the change. Choose one representative agent with the original failure and a relevant shared dependency to check, if one exists.
 Use the same operating account and normal entry point. Test the event that could undo the repair, such as settings regeneration or software replacement.
@@ -70,7 +77,7 @@ Stop at three failed attempts at the same repair, or sooner if the existing limi
 
 ## Report the decision
 
-Lead with the business result. In plain language explain the failure, immediate cause, enabling weakness, durable correction and proof.
+Finish with a tested recommendation, an evidence-backed reason to close, or a precise blocker after the available work is done. Explain confidence, what each test settled, and any relevant test you could not run and why. For a live decision, explain the practical effects, interruption and recovery. Lead with the business result. In plain language explain the failure, immediate cause, enabling weakness, durable correction and proof.
 Say which changes were proposed, applied or proved. Include any remaining uncertainty, original lost output and the next owner or decision when needed.
 Use the existing issue and journal according to the agent’s role. Link evidence, reconcile later updates and retire stale approval requests.
 
