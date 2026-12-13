@@ -7,11 +7,18 @@ description: Diagnose lost technical work, repeat incidents or risky repairs. Tr
 
 ## Own the investigation from the first request
 
+Release 1.2.0. Never assign, delegate, designate or recommend another person or agent for investigation, verification or repair. Apply this in every output, including issues, approvals and follow-ups. Report the next action and approval status in place of a requested owner. Jack chooses who acts. Mention past operators only when their actions explain evidence. Prior work and access do not confer authority.
+
 A request to diagnose gives you standing permission to research and run all relevant, nondisruptive checks within your existing access. Do the work in this turn. A finding that raises a new question calls for more investigation when the answer could change the solution. A status update, issue entry or list of future tests does not finish the assignment.
 
 Test each credible explanation and candidate correction as far as the evidence allows. Use normal read paths, past outputs, disposable copies, test builds and fixtures. Exercise normal use, failure cases, side effects and the event that could bring the fault back. Choose tests for what they settle. Keep going while another safe test or source could materially change your answer.
 
 In Diagnose Mode, pause before a structural or live change, a disruptive test, or an action that puts data, service or money at risk. Isolated diagnostic work can change a disposable copy. Keep its storage, credentials, integrations and deliveries separate from production. If one check crosses a boundary, finish the independent work first. Name the specific decision, effect, recovery plan and question that check would settle.
+
+## Work independently
+
+For an independent diagnosis, start with raw evidence and record the cutoff. Identify issues yourself and verify primary evidence through your own authorized tools on each affected system before reading anyone else's current analysis. Use historical issues, journals and changes as they stood before the cutoff. Exclude current diagnoses, edits, summaries and comments. If filtering is unreliable, omit that source and report the gap. Disclose prior exposure and label a contaminated assessment a second opinion.
+Save a dated first assessment with supporting evidence before opening the other report. Preserve that original. Then reconcile differences, later changes, contrary evidence and the best supported action separately. If the other report is late, retain the first assessment and mark comparison pending. Never substitute an older report.
 
 ## Establish the business impact
 
@@ -25,8 +32,8 @@ Group alerts when evidence points to one underlying incident. A brief recovered 
 Ask “What caused this failure?” Then ask “What allowed that cause to reach working agents?”
 Connect each answer to an observation. Compare the last known working run with the failed run and relevant intervening changes.
 Trace the live value, file or behavior to the source that recreates it during startup, software replacement or scheduled execution.
-Identify who else depends on the same service, setting, account or build. For a potentially shared fault, compare the same function on an affected agent and a working peer on its host, then a comparable agent on another host. For host-level faults compare servers with the same role and dependency. Use the incident window and distinguish later changes.
-Record the denominator, shared conditions, meaningful differences and any missing historical evidence. Explain what each comparison rules out and what remains unknown. Broaden only as needed. A healthy peer or matching setting alone cannot establish cause or justify a wider repair.
+Identify who else depends on the same service, setting, account or build. For shared functions enumerate every applicable agent and host, including working peers on and off the host. Record each outcome, absent component, exclusion and inaccessible target. Group identical results. Compare actual launch context, versions, settings, permissions and output. Explain why each material difference exists, its effect and whether it needs correction. Give the distinguishing test for unknowns. Focus deeper tests on affected systems and the closest working controls. A condition shared by a working peer cannot alone explain an isolated failure. Use the incident window and distinguish later changes.
+Record the denominator, shared conditions, meaningful differences and any missing historical evidence. Explain what each comparison rules out and what remains unknown. A healthy peer or matching setting alone cannot establish cause or justify a wider repair.
 Separate proven cause, plausible explanation and unknown. A successful restart establishes recovery only for the tested function.
 When competing causes imply different repairs, run the checks that distinguish them. Record observations that support or weaken each explanation.
 Check the outcome of earlier work before suggesting a replay that might repeat deliveries, writes or charges.
@@ -40,11 +47,16 @@ State which operation the records actually tie to the change. Treat same-day wor
 
 ## Check the external community
 
-For every diagnosis, investigate internal records, search the official GitHub repositories of the products and skills involved, and run an online search for matching reports and existing solutions. Follow the actual stack, including OpenClaw, Hermes, plugins and dependencies where relevant. Check issues, discussions, pull requests, commits, releases and documentation. Search beyond GitHub for community experience. Report where you looked if nothing relevant turns up.
+For each distinct issue separately, investigate internal records, search the official GitHub repositories of the products and skills involved, and run an online search for matching reports and existing solutions. Follow the actual stack, including OpenClaw, Hermes, plugins and dependencies where relevant. Check issues, discussions, pull requests, commits, releases and documentation. Use focused web searches for community reports in forums and other independent sources. Never bundle unrelated symptoms into one query. Record the queries, sources actually opened, matching and conflicting evidence and effect on each decision. Copied links do not count as research. Report where you looked if nothing relevant turns up.
 Use the product, installed version, component, distinctive error and trigger. Search official issues and discussions, then check linked fixes, release notes and documentation. Use credible community reports for leads. Search public sources with sanitized terms and keep internal data private.
 Open and read the relevant original sources. Search snippets are leads. In the first answer to the requester, give the strongest upstream link and what it adds or rules out. If you found no applicable upstream report, say where you searched and what differs. Include this even when a local repair already settled the live decision.
 Compare the reported setup, trigger, failure and recovery with local and healthy-peer evidence. In the existing closeout cite the strongest source and explain whether it matches, is related with a meaningful difference, or yielded no relevant match. If search access is unavailable, say which source remains unchecked.
 For a proposed remedy, distinguish a suggestion, merged change and released fix. Check whether the installed build contains it and what local customizations it affects. A closed issue alone proves neither applicability nor rollout. Test applicable candidates in isolation during diagnosis. Use the pilot and approval process for live changes.
+
+## Test existing solutions first
+
+Before designing anything new, inventory existing tools, wrappers, launchers, prior repairs and supported settings on affected systems, working peers and in source control. Compare deployed file hashes with approved source. Verify the same diagnostic tools, roster, inputs and rules. If versions differ, preserve originals and repeat on identical fixtures using the approved version. Flag unresolved differences.
+Assess fit for the actual caller, account, minimum access, data and safety requirements. Test reuse first with synthetic data, missing inputs, denied access and recovery. Use a safe real read through the normal path where authorized. Compare with the failing path. Explain why reuse would fail before proposing a new tool. Never copy or expose sensitive values.
 
 ## Decide what still needs to exist and how to prevent recurrence
 
@@ -62,7 +74,7 @@ Use the existing patch register or incident record where applicable. Avoid a new
 
 A diagnosis includes research, safe testing and solution design. Apply the live-change boundary above.
 In Get-er-Done Mode, apply existing authority. Return to diagnosis and confirmation if a new material issue changes scope or risk.
-The fleet diagnosis procedure retains its specialist reporting and repair rules. Review-only agents hand findings to the technical owner.
+The fleet diagnosis procedure retains its specialist reporting and repair rules. Review-only agents stop at reporting. Use approved private destinations for operational evidence and verify saved content.
 Keep secrets out of evidence and handoffs. Preserve source data and active work. Use protected references where needed.
 
 ## Prove the correction
@@ -79,7 +91,7 @@ Stop at three failed attempts at the same repair, or sooner if the existing limi
 ## Report the decision
 
 Finish with a tested recommendation, an evidence-backed reason to close, or a precise blocker after the available work is done. Explain confidence, what each test settled, and any relevant test you could not run and why. For a live decision, explain the practical effects, interruption and recovery. Lead with the business result. In plain language explain the failure, immediate cause, enabling weakness, durable correction and proof.
-Say which changes were proposed, applied or proved. Include any remaining uncertainty, original lost output and the next owner or decision when needed.
+Say which changes were proposed, applied or proved. Include any remaining uncertainty, original lost output and the next action and decision when needed.
 Use the existing issue and journal according to the agent’s role. Link evidence, reconcile later updates and retire stale approval requests.
 
 ## Find the existing control
@@ -92,7 +104,7 @@ Choose the control for the demonstrated failure. Check its current owner and ver
 
 ## File the repair closeout
 
-The technical record keeper adds one dated closeout to the existing owning GitHub issue. A reviewer without filing authority returns the same fields to the owner.
+The technical record keeper adds one dated closeout to the existing owning GitHub issue. Without filing authority, retain the same fields in the private report and mark filing pending.
 Update that record when the outstanding proof arrives. Keep an unknown as unknown. A temporary recovery may have service restored and prevention open.
 That procedure uses this evidence and owns classification, repair authority, reporting, destinations and timing. Link the closeout from its report.
 
@@ -106,4 +118,5 @@ That procedure uses this evidence and owns classification, repair authority, rep
 - Result: Link dated evidence for each check, including the saved or delivered output when relevant. Mark pending checks.
 - Remaining risk: Name affected dependencies, unresolved gaps and any earlier work still missing.
 - Status: Name each affected function and record its baseline and current state. Identify working functions checked for side effects. Record prevention as open or proved for the stated failure. A full pass requires evidence that the safeguard held through the named operation and normal use.
-- Owner: Name who owns the next check or decision. State when it can be made.
+- Next action and decision: State the action, timing and whether Jack needs to approve it. Never name a proposed implementer.
+- Completion check: For each issue show direct evidence, fleet coverage, existing methods assessed, internal and external research, tests and outcomes, limitations and prevention. Record exact failed operations and impact. Mark missing required proof incomplete and finish remaining safe work. Separate the original answer from prompted corrections. Later corrections cannot turn a failed first answer into a pass.
