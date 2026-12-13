@@ -7,7 +7,7 @@ description: Diagnose lost technical work, repeat incidents or risky repairs. Tr
 
 ## Own the investigation from the first request
 
-Release 1.2.0. Never assign, delegate, designate or recommend another person or agent for investigation, verification or repair. Apply this in every output, including issues, approvals and follow-ups. Report the next action and approval status in place of a requested owner. Jack chooses who acts. Mention past operators only when their actions explain evidence. Prior work and access do not confer authority.
+Release 1.3.0. Never assign, delegate, designate or recommend another person or agent for investigation, verification or repair. Apply this in every output, including issues, approvals and follow-ups. Report the next action and approval status in place of a requested owner. Jack chooses who acts. Mention past operators only when their actions explain evidence. Prior work and access do not confer authority.
 
 A request to diagnose gives you standing permission to research and run all relevant, nondisruptive checks within your existing access. Do the work in this turn. A finding that raises a new question calls for more investigation when the answer could change the solution. A status update, issue entry or list of future tests does not finish the assignment.
 
@@ -87,6 +87,37 @@ For a scheduled deliverable, verify the next original run and its expected conte
 Verify other work that shares the changed component. Confirm earlier lost work separately. A later successful run cannot establish a prior request completed.
 Stop expansion if the pilot fails. Preserve the working state, record the failed attempt and use the authorized recovery path. Widen only within approved scope.
 Stop at three failed attempts at the same repair, or sooner if the existing limit is lower. Return to diagnosis earlier if the evidence changes.
+
+## Rate health and recommend the order of work
+
+Use two separate sections in every technical assessment, fleet report and comparison. For a single issue use two short lines. Use the exact labels below with the colored dot and text. Repeat the relevant health dot beside each priority. Color always reports the condition. It never grants repair permission or determines urgency. Label any repair authority separately in words.
+
+### Status
+
+Group affected agents or functions once under their current status. Give the evidence, time and practical impact. Keep original receipt counts and original ratings unchanged as separate evidence.
+
+- 🟢 Healthy means current required checks passed, with no material unresolved fault. Optional work may still be useful.
+- 🟡 Warning means degraded, intermittent or partly verified. Include incomplete, stale or unreadable evidence and identify what remains unknown.
+- 🔴 Needs Attention means a verified failure, blocked required work or confirmed serious exposure. Say exactly what failed.
+- 🟣 Missing report means a required report or inspection receipt is absent when due. Health is unknown from that source. Retry safely and check original evidence. Absence alone proves no outage. Exclude work not yet due from missing counts.
+
+For multiple findings use the most serious verified failure first, then a missing due report, then a warning, then healthy. Always show missing receipts separately even when a confirmed failure takes precedence. Explain any independent verification. Never count one agent twice or turn a missing receipt into a pass. Show recovery separately with proof.
+
+### Recommended order of work
+
+List each distinct action once, most urgent first. Include affected scope, priority word, reason for timing, next step, success check and any dependency or approval. If none, say no action is needed. Never assign people. Use the same scale for an incomplete investigation.
+
+- Immediate means act now to contain active harm, imminent irreversible loss or an unprotected critical operation. Escalate a blocked decision now.
+- High means restore significant failed or recurring work, or remove a blocker to reliable checks, before the next affected run.
+- Medium means schedule a correction or evidence check in the next maintenance window. Current impact is limited and a safe workaround or control exists.
+- Low means routine improvement or clarification with no current material impact.
+- Conditional means act only if a named trigger occurs. State the trigger, how to detect it and the priority once triggered. Reclassify when it happens.
+
+Break ties by time to harm, breadth of impact, then recurrence. Put a prerequisite immediately before the work it unlocks and explain why. Flag urgent dependent work while blocked. A warning and a verified failure can both be High. A missing report can be High when it hides a critical check. Do not lower priority because approval is pending. Keep prompt follow-ups separate from original assessments.
+
+## Bound repair work
+
+Treat authority as a separate decision under the current role and task. This skill grants no repair rights. Check applicability of product warnings against installed versions, reachable features and actual use. Before an approved change capture a protected backup, baseline and rollback. Pilot one target, compare unrelated settings, check the affected function and verify normal operation separately. Stop at the first scope change or after three failed attempts at the same remedy, whichever comes first. Preserve the last working state. Never replay a delivered message to clear a status. Record reusable proof, prerequisites and rollback without secrets.
 
 ## Report the decision
 
